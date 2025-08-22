@@ -1,0 +1,19 @@
+[
+  { "id": 1, "nombre": "Promo de picadas", "precio": 18000, "categoria": "Salado", "imagen": "img/picada.jpg" },
+  { "id": 2, "nombre": "Sándwiches de miga (24u)", "precio": 23000, "categoria": "Salado" },
+  { "id": 3, "nombre": "Vianda diaria", "precio": 7000, "categoria": "Salado" },
+  { "id": 4, "nombre": "Pastas caseras", "precio": 10000, "categoria": "Salado" },
+  { "id": 5, "nombre": "Empanadas (12u)", "precio": 14000, "categoria": "Salado", "imagen": "img/empanadas.jpg" },
+  { "id": 6, "nombre": "Pizza casera", "precio": 12000, "categoria": "Salado", "imagen": "img/pizza.jpg" },
+  { "id": 7, "nombre": "Torpedos", "precio": 10000, "categoria": "Salado" },
+  { "id": 8, "nombre": "Rogel", "precio": 18000, "categoria": "Dulce", "imagen": "img/rogel.jpg" },
+  { "id": 9, "nombre": "Budín casero", "precio": 5000, "categoria": "Dulce" },
+  { "id": 10, "nombre": "Pepas caseras", "precio": 4000, "categoria": "Dulce" },
+  { "id": 11, "nombre": "Torta Chajá", "precio": 25000, "categoria": "Dulce", "imagen": "img/chaja.jpg" },
+  { "id": 12, "nombre": "Lemon Pie", "precio": 22000, "categoria": "Dulce", "imagen": "img/lemonpie.jpg" },
+  { "id": 13, "nombre": "Torta Toffee", "precio": 24000, "categoria": "Dulce" },
+  { "id": 14, "nombre": "Torta frutilla con crema", "precio": 23000, "categoria": "Dulce" },
+  { "id": 15, "nombre": "Tortas fritas (6u)", "precio": 4000, "categoria": "Dulce" },
+  { "id": 16, "nombre": "Churros (6u)", "precio": 6000, "categoria": "Dulce" },
+  { "id": 17, "nombre": "Chocotorta", "precio": 20000, "categoria": "Dulce" }
+]

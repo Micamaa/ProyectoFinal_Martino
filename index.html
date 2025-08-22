@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lo de Vivi Comida Casera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Lo de Vivi Comida Casera</h1>
+  </header>
+
+  <main>
+    <section id="productos-section">
+      <h2>Productos</h2>
+      <div id="productos" class="productos-grid"></div>
+    </section>
+
+    <section id="carrito-section">
+      <h2>Carrito</h2>
+      <div id="carrito"></div>
+      <div id="totales"></div>
+      <button id="vaciarCarritoBtn">Vaciar Carrito</button>
+      <button id="finalizarCarritoBtn">Finalizar Compra</button>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="app.js"></script>
+  <script>
+    document.getElementById("vaciarCarritoBtn").addEventListener("click", vaciarCarrito);
+    document.getElementById("finalizarCarritoBtn").addEventListener("click", finalizarCompra);
+  </script>
+</body>
+</html>
